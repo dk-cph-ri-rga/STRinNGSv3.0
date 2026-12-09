@@ -7,7 +7,7 @@ STRinNGS is a tool to analyse Short Tandem Repeats (STR) in massive parallel seq
 
 ###### Docker
 
-Do Docker option is available for this version.
+No Docker option is available for this version.
 
 ###### Linux: installation from source
 
